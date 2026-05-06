@@ -66,20 +66,30 @@ These features are clinically consistent with Parkinson's-related impairment of 
 
 ```
 parkinsons_voice_analysis/
-├── data/                    # UCI Parkinson's dataset (.data file)
+│
+├── data/                     
+│   └── parkinsons.data           # UCI Parkinson's dataset
+│
 ├── notebooks/
-│   └── parkinsons_voice_analysis.ipynb   # Main analysis notebook
-├── figures/
-│   ├── eda/                 # EDA visualizations
-│   ├── random_forest/       # RF confusion matrix, ROC, feature importance
-│   ├── neural_network/      # Training history, confusion matrix, ROC
-│   └── shap/                # SHAP bar plot, waterfall plots
-├── models/
-│   └── neural_network.h5    # Saved Keras model
+│   └── parkinsons_voice_analysis.ipynb   # Main end-to-end analysis
+│
+├── figures/                     # All generated visualizations
+│   ├── class_distribution.png
+│   ├── correlation_heatmap.png
+│   ├── feature_distributions.png
+│   ├── boxplots.png
+│   ├── violin_plots.png
+│   └── missing_data_matrix.png
+│
+├── models/                      # Trained models
+│   ├── random_forest.pkl
+│   └── neural_network.h5
+│
 ├── reports/
-│   └── parkinsons_report.docx   # Full project report
-├── requirements.txt
-└── README.md
+│   └── parkinsons_voice_analysis_report.pdf   # Project report
+│
+├── requirements.txt             # Project dependencies
+└── README.md                    # Project documentation
 ```
 
 ---
